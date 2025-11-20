@@ -1,5 +1,5 @@
-## ¿QUE ÉS KANBLUE?
-***
+## **¿QUE ÉS KANBLUE?**
+
 Kanblue es nuestra aplicación para gestión de proyectos.
 En ella, equipos pueden crear y gestionar proyectos en estilo Kanban, asignando usuarios, tipos de tarea, estados....
 
@@ -11,7 +11,7 @@ A continuación, iremos tratando parte por parte como utilizar cada apartado.
 
 ***
 
-## 1 | REGISTRO
+## **1 | REGISTRO**
 
 Para poder empezar a utilizar nuestra aplicación, debe crear una cuenta de usuario.
 Para ello, disponemos de un formulario de registro.
@@ -31,3 +31,16 @@ Esta pantalla tiene varios filtros de error:
 - El email y el nombre no deben estar ya registrados.
 
 Con todo esto, usted podrá registrarse en nuestra plataforma, y comenzar a utilizarla.
+
+***
+
+## **2 | LOGIN**
+
+En LOGIN, usted podrá iniciar sesión con su perfil para así acceder a las características de nuestra aplicación.
+
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/75fafcaa-efc2-48a5-b8af-aea7183fb970" />
+
+El formulario es bastante sencillo. Basta con introducir su nombre de cuenta y su contraseña.
+
+El sistema comprobará que los datos adjuntos sean válidos, en caso contrario no podrá iniciar sesión.
+
