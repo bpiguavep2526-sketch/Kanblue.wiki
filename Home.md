@@ -5,11 +5,11 @@ En esta guía, encontrarás toda explicación sobre el funcionamiento de la apli
 
 Para comenzar a navegar, le proporcionamos 3 enlaces hacia los 3 pilares de este manual:
 
-1 | Características del programa
+[1 | Características del programa](https://github.com/bpiguavep2526-sketch/Kanblue/wiki/CARACTER%C3%8DSTICAS-DEL-PROGRAMA)
 
-2 | Explicación del funcionamiento
+[2 | Explicación del funcionamiento](https://github.com/bpiguavep2526-sketch/Kanblue/wiki/EXPLICACIONES-DEL-PROGRAMA)
 
-3 | Despliegue en hosting
+[3 | Despliegue en hosting](https://github.com/bpiguavep2526-sketch/Kanblue/wiki/PROCESO-DE-DESPLIEGUE)
 
 Esperamos que disfrute con nuestro programa.
 
