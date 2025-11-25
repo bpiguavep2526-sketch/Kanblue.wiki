@@ -72,4 +72,40 @@ Por otro lado, puedes darle a eliminar para borrar el proyecto.
 
 **IMPORTANTE**! Eliminar no borra el proyecto de la Base de Datos, solo la desactiva (cambiando el valor de su campo activo a 0), haciendo que el sistema no la lea.
 
+Para acceder a las tareas del proyecto, haga clic en ABRIR PROYECTO.
+
+***
+
+## **4 | TAREAS**
+
+En TAREAS podrás visualizar y controlar las tareas existentes sobre tu proyecto.
+Al acceder, veras una tabla al estilo KANBAN.
+- ¿Qué es Kanban? Es una metodologia de gestión de equipos visual. Los integrantes definen las tareas necesarias a hacer, y van desplazandolas entre las diferentes columnas según el estado/progreso que lleven. Esto permite visualizar el flujo de trabajo, la cantidad de recursos disponibles y el progreso del proyecto.
+
+Las tareas se verán mostradas en formato de estas tarjetas, que mostrarán título, descripción, usuario asignado y clase.
+
+Para crear tareas, basta con seleccionar CREAR TAREA.
+Navegará al formulario de creación de tareas, donde deberá especificar el título, usuario, descripción, tipo y estado.
+Al clicar guardar, la tarea se registrará, y el formulario se reiniciará para que usted pueda crear una nueva tarea.
+
+Para editar una tarea existente, haga clic en el botón azul de información (i), que encontrará en la parte inferior izquierda de la tarjeta.
+Al hacerlo, cargarán los datos existentes de esta. Puede modificarlos como vea oportuno.
+Si deja algún campo vacío, el sistema no lo guardará.
+
+Para DESACTIVAR una tarea, puede hacerlo desde el mismo menú de edición de TAREAS.
+
+Por último, recalcar que las tareas son arrastrables entre columnas. Al hacerlo, el estado de esta se actualizará a la de la columna indicada.
+Si una tarea esta en estado DONE (ACABADO), no será arrastrable.
+
+***
+
+## **5 | PERFIL DE USUARIO**
+
+Por último, si lo desea puede editar su perfil.
+Desde la vista de proyectos, en la esquina superior derecha, verá un icono de usuario. Clique, y accederá a los datos de su perfil.
+Desde aquí podrá cerrar sesión, y modificar sus detalles.
+
+La modificación de perfil de usuario sigue las mismas directrices que el registro: asegurese de llenar todos los campos si desea editar, si algun campo está vacio, no será tomado en cuenta. Las contraseñas deben ser identicas en caso de quererse cambiar, y el nombre y email que desee editar a uno nuevo, no debe estar registrado previamente.
+
+Recuerdo, cierre sesión antes de cerrar la página. Sino, al acceder será redirigido a la vista de proyectos (o hasta que su sesión activa expire.)
 
