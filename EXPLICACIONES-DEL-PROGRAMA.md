@@ -1,16 +1,17 @@
 ## EXPLICACIONES DE PROGRAMA
 
-Si desea hacer modificaciones o adaptar este programa a sus necesidades, puede hacerlo libremente. Para facilitarle la comprensión del código, en esta sección hablaremos sobre como hemos preparado cada cosa.
+**Si desea hacer modificaciones o adaptar este programa a sus necesidades**, puede hacerlo libremente. Para facilitarle la comprensión del código, en esta sección hablaremos sobre como hemos preparado cada cosa.
 
 ***
 
 ## 1 | REGISTRO, LOGIN
 
-Para el registro, utilizamos un FORM que realiza un POST (Crear y guardar) a la base de datos, según los valores indicados en este:
-- Nombre
-- Email
-- Contraseña
-- Confirmar contraseña
+Para el registro, utilizamos un **FORM** que realiza un POST (Crear y guardar) a la base de datos, según los valores indicados en este:
+- **Nombre**
+- **Email**
+- **Contraseña**
+- **Confirmar contraseña**
+
 Al confirmar los datos, el sistema realiza una comprobación en el frontend, que comprueba que los campos estén llenos, que el email tenga un formato válido (@)... y el backend comprueba otros parámetros:
 - El nombre no debe estar registrado en la BD (Mediante un whereRaw, que permite hacer una consulta a la BD igual que el where, pero pudiendo utilizar más métodos propios del SQL, como max, min, o en este caso el str:lower, que pasa a minusculas el valor textual que encuentre en la BD. Así, podemos comprobar la secuencia introducida sea igual, sin diferencias de minusculas y mayúsculas).
 - El email no debe estar registrado en la BD (Sigue el mismo proceso que el nombre)
@@ -41,10 +42,10 @@ Este formulario, comprueba que los campos estén llenos, y una vez toda la infor
 **¿Qué hace attach?** Permite indicar los valores pertinentes a una relación en una M:N. En este caso, cogeríamos a nuestro usuario, el que ha iniciado sesión, y haríamos un attach con la id_proyecto del nuevo proyecto creado.
 
 Para editar un proyecto, haga clic en el icono de editar. La id del proyecto seleccionado será enviada a la vista de edición, donde cogerá el proyecto de la BD y cargará sus datos en el formulario de edición. Una vez aquí, usted puede realizar 2 acciones:
-- EDITAR -> Modifica los valores del proyecto. Los existentes y guardados serán mostrados por pantalla. Si dichos valores se dejan en blanco, no se guardarán, pues el sistema realiza una comprobación de que el campo no esté vacío, y no sobrescribe valores en dicho caso.
+- EDITAR | Modifica los valores del proyecto. Los existentes y guardados serán mostrados por pantalla. Si dichos valores se dejan en blanco, no se guardarán, pues el sistema realiza una comprobación de que el campo no esté vacío, y no sobrescribe valores en dicho caso.
 Al introducir nuevos valores, y clicar el icono de GUARDAR, el sistema hará un UPDATE a la BD según el proyecto editado (el cual es reconocido por su id_proyecto pasada a la ruta PUT).
 
-- ELIMINAR PROYECTO -> Al hacer clic en eliminar proyecto, el sistema no lo borra de la BD, sino que lo da de baja (lo desactiva). Gracias a un campo denominado ACTIVO, el sistema reconoce si está activado (1), o desactivado (0). Por defecto, todos tienen el valor 1, pero al clicar este botón, se desactiva y ya no será tomado en cuenta. Esta propiedad también es tenida en cuenta al hacer cualquier edición. Si volvemos a un proyecto borrado, cuya vista se ha quedado en caché y lo editamos, el sistema comprueba que esté activo, sino, no hará nada y redirigirá a la vista de Proyectos.
+- ELIMINAR PROYECTO | Al hacer clic en eliminar proyecto, el sistema no lo borra de la BD, sino que lo da de baja (lo desactiva). Gracias a un campo denominado ACTIVO, el sistema reconoce si está activado (1), o desactivado (0). Por defecto, todos tienen el valor 1, pero al clicar este botón, se desactiva y ya no será tomado en cuenta. Esta propiedad también es tenida en cuenta al hacer cualquier edición. Si volvemos a un proyecto borrado, cuya vista se ha quedado en caché y lo editamos, el sistema comprueba que esté activo, sino, no hará nada y redirigirá a la vista de Proyectos.
 
 Por último, al hacer clic en ABRIR PROYECTO, carga la vista TAREAS, la cual recibe la id_proyecto del proyecto seleccionado.
 
