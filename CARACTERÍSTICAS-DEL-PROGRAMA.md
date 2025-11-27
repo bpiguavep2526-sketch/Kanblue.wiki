@@ -80,6 +80,9 @@ Para acceder a las tareas del proyecto, haga clic en ABRIR PROYECTO.
 
 En TAREAS podrás visualizar y controlar las tareas existentes sobre tu proyecto.
 Al acceder, veras una tabla al estilo KANBAN.
+
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/a846be15-c2bc-4cd7-a6dc-ddadf10a8fb7" />
+
 - ¿Qué es Kanban? Es una metodologia de gestión de equipos visual. Los integrantes definen las tareas necesarias a hacer, y van desplazandolas entre las diferentes columnas según el estado/progreso que lleven. Esto permite visualizar el flujo de trabajo, la cantidad de recursos disponibles y el progreso del proyecto.
 
 Las tareas se verán mostradas en formato de estas tarjetas, que mostrarán título, descripción, usuario asignado y clase.
@@ -102,6 +105,10 @@ Si una tarea esta en estado DONE (ACABADO), no será arrastrable.
 ## **5 | PERFIL DE USUARIO**
 
 Por último, si lo desea puede editar su perfil.
+
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/23a66699-9477-4292-84c7-0b705681fc73" />
+
+
 Desde la vista de proyectos, en la esquina superior derecha, verá un icono de usuario. Clique, y accederá a los datos de su perfil.
 Desde aquí podrá cerrar sesión, y modificar sus detalles.
 
