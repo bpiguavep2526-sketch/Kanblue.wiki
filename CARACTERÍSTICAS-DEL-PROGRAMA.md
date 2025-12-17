@@ -120,7 +120,13 @@ Recuerdo, cierre sesión antes de cerrar la página. Sino, al acceder será redi
 
 ## **6 | GRÁFICOS DE TAREAS**
 
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/2489e513-c151-4d6b-bca6-d638380480b2" />
+
+
 Como adición extra a la pantala de tareas, encontramos la pantalla de gráficos, la cual muestra:
+
 - Un primer gráfico que indica sobre el total de tareas la cantidad que hay en cada estado. Clicando en el estado superior, podemos ocultar o mostrar variables.
 - Un segundo gráfico que parte de un selector. Dicho selector, que solo contendrá los usuarios que tengan tareas en el proyecto,  puede mostrar la cantidad de tareas y sus estados que tiene cada usuario asignadas.
+
+
 
