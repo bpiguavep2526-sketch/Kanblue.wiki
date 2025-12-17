@@ -83,6 +83,33 @@ Al clicar guardar, se realiza un UPDATE a la base de datos mediante una petició
 Si por el contrario, quiere desactivarla, haga clic en eliminar tarea. Esto pondrá su activo a 0, y a la hora de cargar tareas no será tomada en cuenta.
 Igual que en tareas, si accede por caché a una vista anterior de un proyecto guardado, y este está desactivado, no sucederá nada y se le redirigirá a la vista de proyectos.
 
+Para acabar con la vista de tareas, al clicar VER GRÁFICOS nos redirigirá a la pantalla de Gráficos, los cuales están hechos con Charts.js, cuya documentación podréis encontrar [aquí](https://www.chartjs.org/docs/latest/).
+
+Charts.js es una librería de Javascript que permite crear gráficos de forma clara y sencilla.
+Para empezar, por controlador, enviamos a la vista la lista de tareas del proyecto, y la lista de Usuarios que forman parte de este mediante el uso de dos selects con eloquent, una que recoje todas las Tareas con id_proyecto igual a la id_proyecto pasada por la vista; y los usuarios que tengan id_user igual a la id_user de alguna tarea del proyecto.
+
+Para crear los charts, necestiamos dos componentes:
+* Data, que serán los datos que cargará el gráfico. En este tendremos que definir dos características:
+* * labels, que corresponderán al nombre de cada valor que tendrá.
+* * datasets, que incluyen el valor númerico de cada label. En este indicamos data, una lista que tendrá el valor de cada columna/punto/apartado; backgroundColor, que nos define el color de la columna; hoverOffset, que hará una pequeña animación.
+* Chart, que tendrá la información del formato del gráfico. Para ello, le indicamos:
+* * Type, el tipo de gráfico. Ej. Pie, bar, bubble...
+* * Data, los datos que cargarán el gráfico.
+
+Con esto, creamos 2 gráficos:
+* Uno de tarta (Pie) que calcula sobre el total de tareas, la cantidad que hay de cada estado. Para ello:
+* * Calculamos el número mediante la función getAllTasksStatus(), la cual recorre el array tasks, y mediante un switch va aumentando los valores de backlogTasks, todoTasks, inProgressTasks y doneTasks según el estado correspondiente.
+* * Al realizarse el conteo, configuramos el data y lo inficamos en el chart que vincularemos al elemento HTML de id TaskChart.
+* Luego, creamos uno de barras, el cual cargará tras seleccionar un usuario con tareas asignadas sus datos correspondientes.
+**El selector en el HTML carga todos los usuarios que hemos pasado por Controlador. Cada option tiene un dataset id para poder identificar luego al usuario.
+**Tras clicar el botón VER, ejecutamos loadChartByUser. Esta primero hará una lista, resultante de filtrar tasks según si la id_user de la tarea corresponde con la del usuario elegido.
+**Luego, filtramos la cantidad de tareas por estado como hemos hecho en el gráfico anterior, con un switch.
+**Creamos el data que usará el chart, y le ponemos las variables de cantidad de tareas por estado del usuario.
+**Antes de crear el gráfico, debemos comprobar si hay algún gráfico ya creado. Charts.js permite reutilizar el elemento HTML donde hemos creado el gráfico, pero para ello, primero debemos borrar el anterior. Para ello, hacemos usersChart.destroy(). Si no hay nada, esta línea no hará nada.
+**Luego, creamos nuestro chart de tipo BAR. Para personalizarlo un poco, podemos cambiar la dirección de las barras con options, esconder la leyenda...
+
+De esta forma, es como podemos crear nuestros gráficos de barras.
+
 ***
 
 ## 4 | EDITAR PERFIL
