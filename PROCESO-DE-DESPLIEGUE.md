@@ -16,4 +16,6 @@ Esta secuencia logrará que tenga en el portapapeles una copia exacta de como La
 - Usuario -> su usuario de byethost
 - Contraseña -> su contraseña de byethost
 
+6. Para evitar problemas con CloudFlare a la hora de hacer un fetch con un PUT, cambiamos la ruta del updateStatus de PUT a POST, lo mismo con el fetch, debido a que CloudFlare el PUT con fetch no lo considera seguro.
+
 Con todas estas configuraciones, la página web será desplegable en su dominio (de igual manera que si la desplegara en localhost).
